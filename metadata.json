@@ -1,0 +1,6 @@
+{
+  "name": "AI-Powered Customer Support Analytics Dashboard",
+  "description": "An executive customer support dashboard with CSV ticket processing, key performance indicators, dynamic multi-dimensional charts, and server-side AI insights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
